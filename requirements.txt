@@ -1,0 +1,4 @@
+fastapi==0.124.0
+fastapi_mail==1.6.0
+python-dotenv==1.2.1
+sqlmodel==0.0.27
